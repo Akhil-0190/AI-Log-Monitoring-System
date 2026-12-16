@@ -85,22 +85,6 @@ Interactive Dashboard
 
 ---
 
-## My Contributions
-
-This project was developed collaboratively as a three-member final-year project.
-
-My primary contributions included:
-
-- Designing the overall system architecture.
-- Developing the backend analytics pipeline.
-- Building the log ingestion workflow.
-- Implementing preprocessing and feature engineering.
-- Developing anomaly detection and event correlation modules.
-- Integrating local LLM inference using Ollama.
-- Designing the AI-assisted incident analysis workflow.
-
----
-
 ## Engineering Highlights
 
 - Designed a modular architecture separating ingestion, processing, analytics, alerts, reporting, and user interface components.
@@ -160,8 +144,6 @@ The accompanying documentation provides additional architectural details, workfl
 ## Acknowledgements
 
 Developed collaboratively as a final-year Computer Science and Engineering project.
-
-My primary contributions focused on system architecture, backend development, analytics pipeline implementation, and AI integration using local LLM inference.
 
 ---
 
