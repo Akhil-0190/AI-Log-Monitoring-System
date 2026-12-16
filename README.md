@@ -111,6 +111,35 @@ My primary contributions included:
 
 ---
 
+## Getting Started
+
+### Prerequisites
+
+- Python 3.10+
+- [Ollama](https://ollama.com/) running locally (`http://localhost:11434`) with the `llama3.2` model pulled for AI incident explanations and reports:
+
+```bash
+ollama pull llama3.2
+```
+
+### Run Locally
+
+```bash
+git clone https://github.com/Akhil-0190/AI-Log-Monitoring-System.git
+cd AI-Log-Monitoring-System
+
+python -m venv .venv
+# Windows: .venv\Scripts\activate
+# macOS/Linux: source .venv/bin/activate
+
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+> **Demo Login:** Defaults to `admin` / `admin` for local demonstration. Override credentials via environment variables `APP_USERNAME` and `APP_PASSWORD`.
+
+---
+
 ## Project Documentation
 
 Detailed project documentation, including the complete system architecture, workflow diagrams, implementation methodology, UI screenshots, and research paper, is available below.
@@ -133,3 +162,9 @@ The accompanying documentation provides additional architectural details, workfl
 Developed collaboratively as a final-year Computer Science and Engineering project.
 
 My primary contributions focused on system architecture, backend development, analytics pipeline implementation, and AI integration using local LLM inference.
+
+---
+
+## License
+
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.

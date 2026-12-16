@@ -20,6 +20,7 @@ def save_anomalies(df):
     if len(anomalies) == 0:
         return
 
+    os.makedirs("outputs", exist_ok=True)
     path = "outputs/anomalies.json"
 
     data = anomalies.tail(50).to_dict(orient="records")
@@ -33,6 +34,7 @@ def save_incidents(incidents):
     if not incidents:
         return
 
+    os.makedirs("outputs", exist_ok=True)
     path = "outputs/incidents.json"
 
     with open(path, "a", encoding="utf-8") as f:
@@ -44,6 +46,7 @@ def save_root_causes(root_causes):
     if not root_causes:
         return
 
+    os.makedirs("outputs", exist_ok=True)
     path = "outputs/root_causes.json"
 
     with open(path, "a", encoding="utf-8") as f:
